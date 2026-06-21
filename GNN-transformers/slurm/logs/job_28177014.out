@@ -1,0 +1,43 @@
+gnn tagger: 155,075 parameters on cuda, classes=('light', 'charm', 'bottom')
+epoch   1 | val loss 0.5762 | val acc 0.799 | 9.2s
+epoch   2 | val loss 0.5489 | val acc 0.810 | 4.6s
+epoch   3 | val loss 0.5394 | val acc 0.814 | 4.6s
+epoch   4 | val loss 0.5346 | val acc 0.814 | 4.6s
+epoch   5 | val loss 0.5290 | val acc 0.817 | 4.6s
+epoch   6 | val loss 0.5250 | val acc 0.817 | 4.6s
+epoch   7 | val loss 0.5219 | val acc 0.819 | 4.6s
+epoch   8 | val loss 0.5248 | val acc 0.818 | 4.6s
+epoch   9 | val loss 0.5217 | val acc 0.820 | 4.6s
+epoch  10 | val loss 0.5186 | val acc 0.821 | 4.6s
+epoch  11 | val loss 0.5193 | val acc 0.820 | 4.6s
+epoch  12 | val loss 0.5211 | val acc 0.820 | 4.6s
+epoch  13 | val loss 0.5190 | val acc 0.821 | 4.5s
+epoch  14 | val loss 0.5165 | val acc 0.820 | 4.6s
+epoch  15 | val loss 0.5153 | val acc 0.821 | 4.6s
+                                  
+================================= 
+Global information about the job: 
+================================= 
+  
+Job owner: nhartman(54756)
+Job name:  gnn-no-res
+Node list: ravg1084
+Job start: Sat Jun 20 02:33:54 CEST 2026
+Job end:   Sat Jun 20 02:35:54 CEST 2026
+Work dir:  /raven/u/nhartman/GNN-transformers
+Command:   /raven/u/nhartman/GNN-transformers/slurm/train_job.sbatch
+  
+  
+  
+==========================================================================================
+Information on jobsteps (Note: MaxRSS/AveRSS is the maximum/average over all 
+tasks of the per-task memory high-water marks; cf. "man sacct"): 
+==========================================================================================
+  
+JobID            JobName NNodes NTasks  NCPUS       MaxRSS       AveRSS    Elapsed ExitCode
+------------- ---------- ------ ------ ------ ------------ ------------ ---------- --------
+28177014      gnn-no-res      1            36                             00:02:00      0:0
+  
+Maximum memory per node: 2.187825 GB (defined as MaxRSS*Ntasks/NNodes)
+CPU utilization: 4.1 %
+  

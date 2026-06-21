@@ -1,0 +1,43 @@
+gnn tagger: 155,075 parameters on cuda, classes=('light', 'charm', 'bottom')
+epoch   1 | train loss 0.6141 | val loss 0.5762 | val acc 0.799 | 8.1s
+epoch   2 | train loss 0.5521 | val loss 0.5489 | val acc 0.810 | 5.1s
+epoch   3 | train loss 0.5369 | val loss 0.5394 | val acc 0.814 | 4.9s
+epoch   4 | train loss 0.5299 | val loss 0.5346 | val acc 0.814 | 4.9s
+epoch   5 | train loss 0.5261 | val loss 0.5290 | val acc 0.817 | 4.9s
+epoch   6 | train loss 0.5209 | val loss 0.5250 | val acc 0.817 | 5.0s
+epoch   7 | train loss 0.5179 | val loss 0.5219 | val acc 0.819 | 5.0s
+epoch   8 | train loss 0.5153 | val loss 0.5248 | val acc 0.818 | 5.2s
+epoch   9 | train loss 0.5148 | val loss 0.5217 | val acc 0.820 | 5.1s
+epoch  10 | train loss 0.5113 | val loss 0.5186 | val acc 0.821 | 5.0s
+epoch  11 | train loss 0.5108 | val loss 0.5193 | val acc 0.820 | 4.9s
+epoch  12 | train loss 0.5092 | val loss 0.5211 | val acc 0.820 | 4.9s
+epoch  13 | train loss 0.5079 | val loss 0.5190 | val acc 0.821 | 4.8s
+epoch  14 | train loss 0.5059 | val loss 0.5165 | val acc 0.820 | 4.9s
+epoch  15 | train loss 0.5053 | val loss 0.5153 | val acc 0.821 | 5.1s
+                                  
+================================= 
+Global information about the job: 
+================================= 
+  
+Job owner: nhartman(54756)
+Job name:  gnn-no-res
+Node list: ravg1154
+Job start: Sat Jun 20 15:43:59 CEST 2026
+Job end:   Sat Jun 20 15:46:03 CEST 2026
+Work dir:  /raven/u/nhartman/GNN-transformers
+Command:   /raven/u/nhartman/GNN-transformers/slurm/train_job.sbatch
+  
+  
+  
+==========================================================================================
+Information on jobsteps (Note: MaxRSS/AveRSS is the maximum/average over all 
+tasks of the per-task memory high-water marks; cf. "man sacct"): 
+==========================================================================================
+  
+JobID            JobName NNodes NTasks  NCPUS       MaxRSS       AveRSS    Elapsed ExitCode
+------------- ---------- ------ ------ ------ ------------ ------------ ---------- --------
+28192033      gnn-no-res      1            36                             00:02:04      0:0
+  
+Maximum memory per node: 2.318680 GB (defined as MaxRSS*Ntasks/NNodes)
+CPU utilization: 4.2 %
+  
